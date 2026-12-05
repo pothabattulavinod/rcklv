@@ -119,7 +119,17 @@
         "CARDNO": "2822729358",
         "HEAD OF THE FAMILY": "Koyya Naga Raju",
         "UNITS": "2",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Koyya Naga Raju",
+            "FPS": "0428012",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "05-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 10.0,
+            "Expected(KG)": 10,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2822839062",
@@ -147,7 +157,17 @@
         "CARDNO": "2822811020",
         "HEAD OF THE FAMILY": "Dakarapu Siva Narayana",
         "UNITS": "4",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Dakarapu Siva Narayana",
+            "FPS": "0428012",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "05-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 20.0,
+            "Expected(KG)": 20,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2808212756",
@@ -159,7 +179,17 @@
         "CARDNO": "2822815130",
         "HEAD OF THE FAMILY": "Dakarapu Vijaya Kumar",
         "UNITS": "3",
-        "CURRENT_MONTH_TRANSACTION": null
+        "CURRENT_MONTH_TRANSACTION": {
+            "Member": "Dakarapu Vijaya Kumar",
+            "FPS": "0428012",
+            "Month": "December",
+            "Year": "2026",
+            "Date": "05-12-2026",
+            "Type": "Bio",
+            "Rice(KG)": 15.0,
+            "Expected(KG)": 15,
+            "Status": "Done"
+        }
     },
     {
         "CARDNO": "2810209729",
